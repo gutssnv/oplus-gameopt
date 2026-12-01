@@ -1,0 +1,10 @@
+[package]
+name = "vendor-oplus-hardware-gameopt-service"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "vendor.oplus.hardware.gameopt-service"
+path = "src/main.rs"
+
+[dependencies]
