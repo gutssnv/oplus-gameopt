@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    manifest_oplus_gameopt.xml
+
+    Aligned with the target ROM:
+      - system_ext/framework/vendor.oplus.hardware.gameopt-V1-java.jar
+      - system/system/etc/vintf/compatibility_matrix.device.xml
+        (AIDL IGameOptHalService/default, optional)
+      - odm/etc/vintf/manifest layout of OOS Nord 3, but AIDL version 1.
+-->
+<manifest version="1.0" type="device">
+    <hal format="aidl">
+        <name>vendor.oplus.hardware.gameopt</name>
+        <version>1</version>
+        <fqname>IGameOptHalService/default</fqname>
+    </hal>
+</manifest>

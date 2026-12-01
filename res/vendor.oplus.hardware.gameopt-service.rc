@@ -1,0 +1,6 @@
+service gameopt_hal_service-1-0 /odm/bin/hw/vendor.oplus.hardware.gameopt-service
+    class hal
+    user system
+    group system readproc root
+    capabilities SYS_NICE
+    interface aidl vendor.oplus.hardware.gameopt.IGameOptHalService/default
